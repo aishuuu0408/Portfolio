@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Base Styles for Premium Aesthetics */
+html {
+  background-color: #030303;
+  color: #ffffff;
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+/* Custom Web Scrollbar with Neon Thumb */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 242, 254, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 242, 254, 0.6);
+  box-shadow: 0 0 8px #00f2fe;
+}
+
+/* Precise Neon Utility Accents with Elegant Visual Fallbacks */
+.text-neon-cyan {
+  color: #00f2fe;
+  text-shadow: 0 0 8px rgba(0, 242, 254, 0.6), 0 0 20px rgba(0, 242, 254, 0.2);
+}
+
+.text-neon-purple {
+  color: #9d4edd;
+  text-shadow: 0 0 8px rgba(157, 78, 221, 0.6), 0 0 20px rgba(157, 78, 221, 0.2);
+}
+
+.text-neon-green {
+  color: #39ff14;
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.5), 0 0 15px rgba(57, 255, 20, 0.15);
+}
+
+/* High-Impact Cyber Glowing Borders */
+.border-neon-cyan {
+  border-color: rgba(0, 242, 254, 0.4);
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.15), inset 0 0 10px rgba(0, 242, 254, 0.05);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.border-neon-cyan:hover {
+  border-color: rgba(0, 242, 254, 0.85);
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.35), inset 0 0 15px rgba(0, 242, 254, 0.1);
+}
+
+.border-neon-purple {
+  border-color: rgba(157, 78, 221, 0.35);
+  box-shadow: 0 0 15px rgba(157, 78, 221, 0.12), inset 0 0 8px rgba(157, 78, 221, 0.04);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.border-neon-purple:hover {
+  border-color: rgba(157, 78, 221, 0.75);
+  box-shadow: 0 0 25px rgba(157, 78, 221, 0.3), inset 0 0 12px rgba(157, 78, 221, 0.08);
+}
+
+/* Cyber corner bracket trims for high-tech industrial aesthetic */
+.cyber-panel {
+  position: relative;
+}
+.cyber-panel::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid #00f2fe;
+  border-left: 2px solid #00f2fe;
+  pointer-events: none;
+}
+.cyber-panel::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 10px;
+  height: 10px;
+  border-bottom: 2px solid #00f2fe;
+  border-right: 2px solid #00f2fe;
+  pointer-events: none;
+}
+
+/* Rotating cyber-dot animation or radar wave */
+@keyframes cyber-radar {
+  0% { transform: scale(0.95); opacity: 0.1; }
+  50% { transform: scale(1.05); opacity: 0.3; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+.cyber-radar-pulse {
+  animation: cyber-radar 3s infinite cubic-bezier(0.1, 0.8, 0.3, 1);
+}
+
+/* Subtle Shimmer Effect */
+@keyframes shimmer {
+  0% { opacity: 0.35; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.35; }
+}
+.animate-pulse-subtle {
+  animation: shimmer 4s infinite ease-in-out;
+}
+
+/* Print Stylesheet for Executive Resume Mode */
+@media print {
+  /* Hide all interactive elements and standard website main wrappers */
+  nav, 
+  main,
+  #pdf-viewer-overlay,
+  button, 
+  input, 
+  textarea, 
+  .no-print, 
+  #recruiter-panel, 
+  .recruiter-toggle-container,
+  .terminal-wrapper,
+  #floating-action-bar,
+  footer {
+    display: none !important;
+  }
+
+  /* Reset document defaults */
+  body, html {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+    font-family: Arial, sans-serif !important;
+  }
+
+  /* Force display of printed resume layout */
+  .print-resume-only {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  /* Reset layout margins for maximum print utilization */
+  @page {
+    margin: 1.5cm;
+    size: A4;
+  }
+}
+
+.print-resume-only {
+  display: none;
+}

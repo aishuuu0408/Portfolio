@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aishwarya S — Portfolio</title>
+    <!-- Entry point to mount all interactive styles and scripts -->
+    <script type="module" src="/src/main.tsx"></script>
+  </head>
+  <body class="bg-[#030303] text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative overflow-x-hidden">
+
+    <!-- Premium Futuristic Background & Neon Glow Elements -->
+    <div class="absolute inset-0 pointer-events-none z-[-1] overflow-hidden">
+      <!-- High-Impact Cyber Radial Neon Spotlights -->
+      <div class="absolute top-[5%] left-[15%] w-[500px] h-[500px] rounded-full bg-radial from-[rgba(0,242,254,0.06)] to-transparent blur-[140px]"></div>
+      <div class="absolute top-[40%] right-[5%] w-[600px] h-[600px] rounded-full bg-radial from-[rgba(157,78,221,0.05)] to-transparent blur-[150px]"></div>
+      <div class="absolute bottom-[15%] left-[20%] w-[550px] h-[550px] rounded-full bg-radial from-[rgba(57,255,20,0.03)] to-transparent blur-[140px]"></div>
+      <!-- Futuristic Cyber Grid Overlay with Subtle Glow -->
+      <div class="absolute inset-0 bg-[linear-gradient(rgba(0,242,254,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(0,242,254,0.02)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+      <div class="absolute inset-0 bg-[linear-gradient(rgba(157,78,221,0.01)_2px,transparent_2px),linear-gradient(90deg,rgba(157,78,221,0.01)_2px,transparent_2px)] bg-[size:200px_200px]"></div>
+    </div>
+
+    <!-- Navigation Header with Glassmorphism and Neon Bottom Border -->
+    <nav id="navbar" class="sticky top-0 z-50 bg-[#030303]/75 backdrop-blur-xl border-b border-[#00f2fe]/10 transition-all duration-300">
+      <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="#hero" class="font-mono tracking-widest font-semibold text-xs text-white hover:text-[#00f2fe] transition-all flex items-center gap-2 group">
+          <span class="w-2 h-2 rounded-full bg-[#00f2fe] group-hover:animate-ping relative inline-flex">
+            <span class="absolute inline-flex h-full w-full rounded-full bg-[#00f2fe] opacity-75 animate-bounce"></span>
+          </span>
+          AISHWARYA S <span class="text-[9px] text-[#00f2fe]/70 border border-[#00f2fe]/30 px-1 rounded bg-[#00f2fe]/5">CV</span>
+        </a>
+
+        <!-- Topic Tabs -->
+        <div class="hidden md:flex items-center gap-8 font-mono">
+          <a href="#summary" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Summary</a>
+          <a href="#experience" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Experience</a>
+          <a href="#education" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Education</a>
+          <a href="#skills" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Skills</a>
+          <a href="#certifications" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Certifications</a>
+          <a href="#projects" class="text-[11px] uppercase tracking-wider text-zinc-400 hover:text-[#00f2fe] transition-all hover:translate-y-[-1px]">Projects</a>
+        </div>
+
+        <div>
+          <!-- Unified Download & Print Trigger -->
+          <button id="btn-print-resume" class="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-mono font-medium bg-black text-white border border-[#00f2fe]/40 hover:border-[#00f2fe] hover:bg-gradient-to-r hover:from-cyan-500/20 hover:to-blue-500/20 hover:shadow-[0_0_15px_rgba(0,242,254,0.4)] transition-all duration-300">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#00f2fe] animate-pulse"></span>
+            Resume PDF
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Floating Action Button with Cyan Halo Alert -->
+    <div id="floating-action-bar" class="fixed bottom-6 right-6 z-40 transform translate-y-16 opacity-0 transition-all duration-500 pointer-events-none">
+      <button id="btn-floating-print" class="flex items-center gap-2 px-4 py-3 rounded-xl bg-black text-white border border-[#00f2fe]/50 shadow-[0_4px_25px_rgba(0,242,254,0.25)] hover:border-[#00f2fe] hover:shadow-[0_4px_35px_rgba(0,242,254,0.45)] transition-all duration-300 pointer-events-auto">
+        <svg class="w-4 h-4 text-[#00f2fe] animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+        </svg>
+        <span class="text-xs font-mono tracking-tight">Print & Save PDF</span>
+      </button>
+    </div>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-4xl mx-auto px-6 py-12 md:py-24 space-y-24 md:space-y-32">
+
+      <!-- Hero Section featuring AI Interactive Canvas -->
+      <section id="hero" class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center scroll-mt-24">
+        <div class="md:col-span-7 space-y-6">
+          <div class="space-y-4">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tighter text-white">
+              Aishwarya S
+            </h1>
+            <p class="text-lg md:text-xl font-mono tracking-tight">
+              Computer Science Engineer & <span class="bg-gradient-to-r from-[#00f2fe] via-blue-400 to-[#9d4edd] bg-clip-text text-transparent font-semibold text-neon-cyan">AI/ML Specialist</span>
+            </p>
+          </div>
+
+          <p class="text-sm md:text-base leading-relaxed text-zinc-400">
+            Final year Computer Science Engineering student with deep interest in Artificial Intelligence and Machine Learning, backed by hands-on experience in Natural Language Processing and Large Language Models. Expert in drafting context-aware workflows & custom intelligent vectors.
+          </p>
+
+          <!-- Action block with neon button styling -->
+          <div class="flex flex-wrap items-center gap-4 pt-4">
+            <a href="#projects" class="flex items-center gap-2 px-6 py-2.5 rounded-full text-xs font-mono font-medium bg-gradient-to-r from-[#00f2fe] to-blue-500 text-black hover:opacity-90 hover:shadow-[0_0_20px_rgba(0,242,254,0.6)] transition-all duration-300">
+              View Work
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+            <button id="btn-hero-print" class="px-6 py-2.5 rounded-full text-xs font-mono font-medium bg-transparent text-[#00f2fe] border border-[#00f2fe]/40 hover:border-[#00f2fe] hover:bg-cyan-500/5 hover:shadow-[0_0_15px_rgba(0,242,254,0.2)] transition-all duration-300">
+              Download Resume
+            </button>
+            <a href="#contact" class="text-xs text-zinc-400 hover:text-[#00f2fe] font-mono underline underline-offset-4 decoration-zinc-800 hover:decoration-[#00f2fe]/50 transition-all">
+              Contact Channels
+            </a>
+          </div>
+        </div>
+
+        <!-- AI Related floating vector network animation with Neon Cyber Framing -->
+        <div class="md:col-span-5 flex justify-center w-full">
+          <div class="relative w-full max-w-sm aspect-square rounded-xl bg-black/95 border-neon-cyan overflow-hidden cyber-panel">
+            <!-- Dedicated high-end canvas visualizer -->
+            <canvas id="neural-canvas" class="w-full h-full block absolute inset-0 z-10 cursor-pointer"></canvas>
+            <div class="absolute inset-0 bg-radial from-transparent to-black/90 pointer-events-none z-20"></div>
+            <!-- Minimal subtle coordinate tag -->
+            <div class="absolute top-3 right-4 z-30 font-mono text-[8px] text-[#00f2fe] bg-black/80 px-1.5 py-0.5 rounded border border-[#00f2fe]/20">
+              ROBOTIC_AI_CORE
+            </div>
+            <div class="absolute bottom-3 left-4 z-30 font-mono text-[8px] text-zinc-500 select-none">
+              TAP_TO_DISCHARGE_ENERGY
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Summary -->
+      <section id="summary" class="scroll-mt-24 space-y-4">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">01 // Summary</h2>
+        </div>
+        <div class="p-6 md:p-8 rounded-xl bg-black/60 border border-[#00f2fe]/20 relative overflow-hidden cyber-panel">
+          <div class="text-sm md:text-base text-zinc-100 leading-relaxed max-w-3xl">
+            Final year Computer Science Engineering student with a deep interest in Artificial Intelligence and Machine Learning, with hands-on experience in NLP and Large Language Models. Experience in building AI-based applications and working with data-driven models for real-world problems.
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Experience -->
+      <section id="experience" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-purple-500/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#9d4edd]">02 // Experience</h2>
+        </div>
+
+        <div class="p-6 md:p-8 rounded-xl bg-black/60 border-neon-purple space-y-4 relative overflow-hidden">
+          <div class="absolute -top-12 -right-12 w-24 h-24 bg-purple-500/5 rounded-full blur-xl pointer-events-none"></div>
+          
+          <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 relative z-10">
+            <div>
+              <h3 class="text-lg md:text-xl font-bold text-white tracking-tight flex items-center gap-2">
+                Techstar Chennai 
+                <span class="px-2 py-0.5 rounded text-[9px] font-mono bg-purple-500/10 border border-purple-500/30 text-[#9d4edd] animate-pulse">INTERNSHIP</span>
+              </h3>
+              <p class="text-xs text-zinc-400 font-mono mt-0.5">Database Operations Intern</p>
+            </div>
+            <div class="text-left sm:text-right font-mono text-xs">
+              <span class="text-[#00f2fe] text-neon-cyan">Nov 2025 — Dec 2025</span>
+              <p class="text-zinc-500 mt-0.5">Chennai, India</p>
+            </div>
+          </div>
+
+          <!-- Structured Achievements Lists with neon glowing dots -->
+          <ul class="space-y-3 pt-2 text-xs md:text-sm text-zinc-300 leading-relaxed relative z-10">
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Worked extensively with <strong class="text-white">SQL Server Management Studio (SSMS)</strong> for automated enterprise database operations.</span>
+            </li>
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Performed <strong class="text-white">CRUD operations, complex JOIN queries, views, and optimized stored procedures</strong> on secure datasets.</span>
+            </li>
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Designed and modified database schemas and tables to improve data organization and retrieval efficiency.</span>
+            </li>
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Collaborated with cross-functional development team members to build modern structured queries.</span>
+            </li>
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Identified anomalies, analysed structured tables and provided rapid diagnostics.</span>
+            </li>
+            <li class="flex items-start gap-3 group">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] shrink-0 group-hover:scale-125 transition-transform"></span>
+              <span>Enhanced collaborative working relationships by actively facilitating regular team standups.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Section: Education -->
+      <section id="education" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">03 // Education</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- College Card with Cyan Neon Accent -->
+          <div class="p-6 rounded-xl bg-black/60 border-neon-cyan flex flex-col justify-between space-y-4 relative overflow-hidden group">
+            <div class="absolute -top-10 -right-10 w-20 h-20 bg-cyan-500/5 rounded-full blur-xl pointer-events-none"></div>
+            <div class="space-y-2 relative z-10">
+              <span class="px-2 py-0.5 rounded text-[8px] font-mono bg-cyan-500/10 border border-cyan-500/30 text-[#00f2fe]">DEGREE</span>
+              <h3 class="text-base font-bold text-white tracking-tight mt-1.5 group-hover:text-[#00f2fe] transition-colors">B.E., Computer Science and Engineering</h3>
+              <p class="text-xs text-zinc-400">Velammal Engineering College, Chennai</p>
+              <p class="text-[11px] font-mono text-zinc-500">2023 — 2027</p>
+            </div>
+            <div class="flex justify-between items-center text-xs font-mono text-white pt-3 border-t border-zinc-800/80 relative z-10">
+              <span class="text-zinc-500">Academic Score:</span>
+              <span class="text-[#00f2fe] font-semibold text-neon-cyan bg-cyan-950/20 px-2 py-0.5 rounded border border-cyan-500/30">GPA: 8 / 10</span>
+            </div>
+          </div>
+
+          <!-- School Card with Purple Accent -->
+          <div class="p-6 rounded-xl bg-black/60 border-neon-purple flex flex-col justify-between space-y-4 relative overflow-hidden group">
+            <div class="absolute -top-10 -right-10 w-20 h-20 bg-purple-500/5 rounded-full blur-xl pointer-events-none"></div>
+            <div class="space-y-2 relative z-10">
+              <span class="px-2 py-0.5 rounded text-[8px] font-mono bg-purple-500/10 border border-purple-500/30 text-[#9d4edd]">HIGH SCHOOL</span>
+              <h3 class="text-base font-bold text-white tracking-tight mt-1.5 group-hover:text-[#9d4edd] transition-colors">HSC Matriculation</h3>
+              <p class="text-xs text-zinc-400">Everwin Matriculation Higher Secondary School, Chennai</p>
+              <p class="text-[11px] font-mono text-zinc-500">2019 — 2023</p>
+            </div>
+            <div class="text-xs font-mono text-zinc-500 pt-3 border-t border-zinc-800/80 flex items-center justify-between relative z-10">
+              <span>Status:</span>
+              <span class="text-[#9d4edd] font-semibold text-neon-purple">Graduation Complete</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Skills -->
+      <section id="skills" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">04 // Skills</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Programming & Databases -->
+          <div class="p-6 rounded-xl bg-black/75 border border-zinc-800/60 hover:border-[#39ff14]/40 transition-all duration-300 space-y-3 relative overflow-hidden group">
+            <div class="absolute top-0 right-0 w-12 h-1 bg-gradient-to-r from-transparent to-[#39ff14] opacity-50 group-hover:opacity-100 transition-opacity"></div>
+            <h3 class="text-xs font-mono text-white tracking-wider flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#39ff14] shadow-[0_0_8px_#39ff14]"></span>
+              Programming & Databases
+            </h3>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#39ff14]/30 hover:text-white transition-all cursor-default">Python</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#39ff14]/30 hover:text-white transition-all cursor-default">SQL</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#39ff14]/30 hover:text-white transition-all cursor-default">SQL Server (SSMS)</span>
+            </div>
+          </div>
+
+          <!-- AI & ML -->
+          <div class="p-6 rounded-xl bg-black/75 border border-zinc-800/60 hover:border-[#00f2fe]/40 transition-all duration-300 space-y-3 relative overflow-hidden group">
+            <div class="absolute top-0 right-0 w-12 h-1 bg-gradient-to-r from-transparent to-[#00f2fe] opacity-50 group-hover:opacity-100 transition-opacity"></div>
+            <h3 class="text-xs font-mono text-white tracking-wider flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe]"></span>
+              AI & ML Architectures
+            </h3>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#00f2fe]/30 hover:text-white transition-all cursor-default">Machine Learning</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#00f2fe]/30 hover:text-white transition-all cursor-default">NLP Models</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#00f2fe]/30 hover:text-white transition-all cursor-default">LLMs</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#00f2fe]/30 hover:text-white transition-all cursor-default">RAG Querying</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#00f2fe]/30 hover:text-white transition-all cursor-default">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <!-- Backend Frameworks -->
+          <div class="p-6 rounded-xl bg-black/75 border border-zinc-800/60 hover:border-[#9d4edd]/40 transition-all duration-300 space-y-3 relative overflow-hidden group">
+            <div class="absolute top-0 right-0 w-12 h-1 bg-gradient-to-r from-transparent to-[#9d4edd] opacity-50 group-hover:opacity-100 transition-opacity"></div>
+            <h3 class="text-xs font-mono text-white tracking-wider flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#9d4edd] shadow-[0_0_8px_#9d4edd]"></span>
+              Backend Integrations
+            </h3>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#9d4edd]/30 hover:text-white transition-all cursor-default">Flask</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-[#9d4edd]/30 hover:text-white transition-all cursor-default">Django (Basics)</span>
+            </div>
+          </div>
+
+          <!-- Sci Libraries & Tools -->
+          <div class="p-6 rounded-xl bg-black/75 border border-zinc-800/60 hover:border-pink-500/40 transition-all duration-300 space-y-3 relative overflow-hidden group">
+            <div class="absolute top-0 right-0 w-12 h-1 bg-gradient-to-r from-transparent to-pink-500 opacity-50 group-hover:opacity-100 transition-opacity"></div>
+            <h3 class="text-xs font-mono text-white tracking-wider flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-500 shadow-[0_0_8px_rgba(239,68,68,0.6)]"></span>
+              Libraries & Developer Tools
+            </h3>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Pandas</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">NumPy</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Scikit-learn</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Hugging Face</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">FAISS Vector Db</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Git Versioning</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Docker Containers</span>
+              <span class="px-2.5 py-1 rounded bg-black border border-zinc-800 text-xs text-zinc-300 hover:border-pink-500/30 hover:text-white transition-all cursor-default">Jupyter</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Certifications -->
+      <section id="certifications" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">05 // Certifications</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Cert 1 -->
+          <div class="p-4 rounded-xl bg-black/60 border border-zinc-800 hover:border-[#00f2fe]/35 hover:shadow-[0_0_15px_rgba(0,242,254,0.1)] transition-all duration-300 flex justify-between items-center gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span class="w-1 h-1 rounded-full bg-[#00f2fe]"></span>
+                Natural Language Processing
+              </h3>
+              <p class="text-[11px] text-[#00f2fe]/80 font-mono mt-0.5">NPTEL Certified</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded bg-cyan-950/20 border border-[#00f2fe]/30 text-[10px] font-mono text-[#00f2fe]">Apr 2026</span>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="p-4 rounded-xl bg-black/60 border border-zinc-800 hover:border-purple-500/35 hover:shadow-[0_0_15px_rgba(157,78,221,0.1)] transition-all duration-300 flex justify-between items-center gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span class="w-1 h-1 rounded-full bg-purple-500"></span>
+                Deep Learning Specialty
+              </h3>
+              <p class="text-[11px] text-purple-400 font-mono mt-0.5">NPTEL Certified</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded bg-purple-950/10 border border-purple-500/30 text-[10px] font-mono text-purple-400">Apr 2026</span>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="p-4 rounded-xl bg-black/60 border border-zinc-800 hover:border-amber-500/35 hover:shadow-[0_0_15px_rgba(245,158,11,0.1)] transition-all duration-300 flex justify-between items-center gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span class="w-1 h-1 rounded-full bg-amber-500"></span>
+                Artificial Intelligence & ML
+              </h3>
+              <p class="text-[11px] text-zinc-400 font-mono mt-0.5">ICTRD National</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded bg-zinc-900 border border-zinc-850 text-[10px] font-mono text-zinc-400">Jan 2025</span>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="p-4 rounded-xl bg-black/60 border border-zinc-800 hover:border-blue-500/35 hover:shadow-[0_0_15px_rgba(59,130,246,0.1)] transition-all duration-300 flex justify-between items-center gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span class="w-1 h-1 rounded-full bg-blue-500"></span>
+                Python Programming
+              </h3>
+              <p class="text-[11px] text-zinc-400 font-mono mt-0.5">ICTRD National</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded bg-zinc-900 border border-zinc-850 text-[10px] font-mono text-zinc-400">Jan 2024</span>
+          </div>
+
+          <!-- Cert 5 -->
+          <div class="p-4 rounded-xl bg-black/60 border border-zinc-800 hover:border-emerald-500/35 hover:shadow-[0_0_15px_rgba(16,185,129,0.1)] transition-all duration-300 md:col-span-2 flex justify-between items-center gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shadow-[0_0_8px_#10b981]"></span>
+                Artificial Intelligence & Machine Learning (AIML)
+              </h3>
+              <p class="text-[11px] text-zinc-450 font-mono mt-0.5">EduTech Academy Specialization</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-[10px] font-mono text-zinc-400">Jan 2024</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Projects (Clean, direct Case Study Layout) -->
+      <section id="projects" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">06 // Featured Project</h2>
+        </div>
+
+        <!-- DocuMind AI Case Study Card -->
+        <div class="p-6 md:p-8 rounded-xl bg-black/80 border-neon-purple space-y-6 relative overflow-hidden group cyber-panel">
+          <!-- Ambient glowing backgrounds on active project hover -->
+          <div class="absolute -bottom-16 -right-16 w-32 h-32 bg-purple-500/10 rounded-full blur-2xl pointer-events-none group-hover:bg-[#00f2fe]/10 transition-colors duration-500"></div>
+          
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-4">
+            <div>
+              <span class="text-[9px] font-mono text-purple-400 bg-purple-500/10 px-2.5 py-0.5 rounded border border-purple-500/30 uppercase tracking-widest">Featured Case Study</span>
+              <h3 class="text-3xl font-bold text-white tracking-tight mt-2 flex items-center gap-2 group-hover:text-[#00f2fe] transition-colors">
+                DocuMind AI
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe]"></span>
+              </h3>
+              <p class="text-xs font-mono text-zinc-400 mt-1">Intelligent Document Chatbot using Retrieval-Augmented Generation (RAG)</p>
+            </div>
+            <div class="font-mono text-[9px] text-[#00f2fe]/60 border border-[#00f2fe]/30 px-2.5 py-0.5 rounded bg-[#00f2fe]/5 self-start sm:self-auto uppercase">
+              RAG Pipeline
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 border-t border-zinc-800/80 pt-6">
+            <!-- Problem -->
+            <div class="space-y-2">
+              <h4 class="text-xs font-mono text-[#00f2fe] tracking-widest uppercase flex items-center gap-1">
+                <span class="text-[10px] text-purple-400">01 /</span> The Problem
+              </h4>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Custom local documents often exist as unstructured silos. Recalling precise technical variables or querying massive files leads to severe LLM hallucinations and tedious manual review overhead.
+              </p>
+            </div>
+
+            <!-- Solution -->
+            <div class="space-y-2">
+              <h4 class="text-xs font-mono text-[#00f2fe] tracking-widest uppercase flex items-center gap-1">
+                <span class="text-[10px] text-purple-400">02 /</span> The Solution
+              </h4>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Conceptualized and developed an end-to-end local RAG pipeline. Built recursive character chunking algorithms, transformed phrases to semantic dense vectors, and structured retrieval in FAISS memory cache arrays for context-aware prompts.
+              </p>
+            </div>
+
+            <!-- Impact -->
+            <div class="space-y-2">
+              <h4 class="text-xs font-mono text-[#00f2fe] tracking-widest uppercase flex items-center gap-1">
+                <span class="text-[10px] text-purple-400">03 /</span> Key Architecture
+              </h4>
+              <ul class="text-xs text-zinc-450 space-y-1.5 list-disc list-inside leading-relaxed pl-1">
+                <li>Built using LangChain and Hugging Face models.</li>
+                <li>Implemented retrieval structured in <strong class="text-white">FAISS</strong> vector database.</li>
+                <li>Designed dynamic chunk splitting pipeline parameters.</li>
+                <li>Evaluated response metrics to improve retrieval correctness.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Technologies Footer with Neon Badge Highlights -->
+          <div class="border-t border-zinc-900 pt-4 flex flex-wrap items-center gap-2">
+            <span class="text-[9px] font-mono text-zinc-500 uppercase tracking-tight mr-1">Stack Components:</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">Python</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">LangChain</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">Hugging Face</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">FAISS</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">Transformers</span>
+            <span class="px-2.5 py-0.5 rounded bg-black border border-zinc-850 hover:border-[#00f2fe]/45 text-[11px] font-mono text-zinc-300 transition-colors">Embeddings</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Contact -->
+      <section id="contact" class="scroll-mt-24 space-y-6">
+        <div class="border-t border-[#00f2fe]/20 pt-8 flex items-center justify-between">
+          <h2 class="text-xs font-mono uppercase tracking-widest text-[#00f2fe]">07 // Contact</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          <!-- Left Info Cards -->
+          <div class="p-6 rounded-xl bg-black/60 border border-zinc-850 flex flex-col justify-between space-y-6 relative overflow-hidden">
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white tracking-tight flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#39ff14] animate-pulse"></span>
+                Contact Information
+              </h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Connect regarding internship openings, academic milestones, machine learning projects, or technical opportunities. Direct contact options are listed below.
+              </p>
+            </div>
+
+            <div class="space-y-3 font-mono text-xs">
+              <div class="p-3 rounded-lg bg-black border border-zinc-850 flex items-center justify-between hover:border-[#00f2fe]/40 transition-colors">
+                <div>
+                  <span class="text-[8px] text-zinc-500 block">EMAIL ADDRESS</span>
+                  <p class="text-white text-xs select-all">aishuuu0408@gmail.com</p>
+                </div>
+                <button id="btn-copy-email" class="px-3 py-1 rounded bg-[#030303] border border-cyan-500/20 text-[10px] text-[#00f2fe] hover:border-[#00f2fe] hover:bg-gradient-to-r hover:from-cyan-500/10 hover:to-transparent transition-all">Copy</button>
+              </div>
+
+              <div class="p-3 rounded-lg bg-black border border-zinc-850 flex items-center justify-between hover:border-[#00f2fe]/40 transition-colors">
+                <div>
+                  <span class="text-[8px] text-zinc-500 block">PHONE NUMBER</span>
+                  <p class="text-white text-xs select-all">+91 9791193452</p>
+                </div>
+                <button id="btn-copy-phone" class="px-3 py-1 rounded bg-[#030303] border border-cyan-500/20 text-[10px] text-[#00f2fe] hover:border-[#00f2fe] hover:bg-gradient-to-r hover:from-cyan-500/10 hover:to-transparent transition-all">Copy</button>
+              </div>
+
+              <div class="p-3 rounded-lg bg-black border border-zinc-850 flex items-center justify-between hover:border-[#9d4edd]/45 transition-colors">
+                <div>
+                  <span class="text-[8px] text-zinc-500 block">LINKEDIN PROFILE</span>
+                  <p class="text-white text-xs">linkedin.com/in/aishwarya-s</p>
+                </div>
+                <a href="https://www.linkedin.com/in/aishwarya-s-503927277" target="_blank" class="px-3 py-1 rounded bg-[#030303] border border-purple-500/20 text-[10px] text-center text-[#9d4edd] hover:border-[#9d4edd] hover:bg-gradient-to-r hover:from-purple-500/10 hover:to-transparent transition-all">Visit</a>
+              </div>
+            </div>
+
+            <div class="text-[9px] font-mono text-zinc-500 pt-2 border-t border-zinc-900 flex justify-between items-center">
+              <span>LOCATION // CHENNAI, INDIA</span>
+              <span class="text-[#00f2fe]">Secure Node</span>
+            </div>
+          </div>
+
+          <!-- Direct Clean Submission form with Neon focused values -->
+          <div class="p-6 rounded-xl bg-black/60 border border-zinc-850 flex flex-col justify-between space-y-4 relative">
+            <h3 class="text-base font-bold text-white tracking-tight flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#00f2fe] animate-pulse"></span>
+              Send a Message
+            </h3>
+            
+            <form id="contact-form" class="space-y-4 flex-1 flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="space-y-1">
+                  <label for="form-name" class="text-[9px] font-mono text-zinc-450 uppercase tracking-wider">Your Name</label>
+                  <input type="text" id="form-name" required placeholder="John Doe" class="w-full bg-black border border-zinc-800 hover:border-zinc-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-[#00f2fe] focus:shadow-[0_0_10px_rgba(0,242,254,0.15)] transition-all font-mono" />
+                </div>
+                <div class="space-y-1">
+                  <label for="form-company" class="text-[9px] font-mono text-zinc-450 uppercase tracking-wider">Company / Institute</label>
+                  <input type="text" id="form-company" required placeholder="E.g. Techstar / College" class="w-full bg-black border border-zinc-800 hover:border-zinc-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-[#00f2fe] focus:shadow-[0_0_10px_rgba(0,242,254,0.15)] transition-all font-mono" />
+                </div>
+                <div class="space-y-1">
+                  <label for="form-message" class="text-[9px] font-mono text-zinc-450 uppercase tracking-wider">Message Description</label>
+                  <textarea id="form-message" required rows="3" placeholder="Tell me about your opportunity or project..." class="w-full bg-black border border-zinc-800 hover:border-zinc-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-[#00f2fe] focus:shadow-[0_0_10px_rgba(0,242,254,0.15)] transition-all font-mono resize-none"></textarea>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" id="btn-submit-form" class="w-full py-2.5 rounded-lg bg-gradient-to-r from-[#00f2fe] to-blue-500 text-black text-xs font-mono font-medium hover:opacity-90 hover:shadow-[0_0_15px_rgba(0,242,254,0.4)] transition-all border border-transparent">
+                  Send Message
+                </button>
+                <p id="form-status" class="hidden text-[11px] font-mono text-center text-[#ff3366] mt-2"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-900 mt-24 py-8 max-w-4xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[9px] font-mono text-zinc-500 uppercase tracking-wider">
+      <div class="flex items-center gap-2">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#00f2fe] animate-pulse"></span>
+        <span>Aishwarya S</span>
+      </div>
+      <div>© 2026 // Chennai, Tamil Nadu, India</div>
+    </footer>
+
+    <!-- High-Fidelity Interactive PDF Viewer Overlay -->
+    <div id="pdf-viewer-overlay" class="fixed inset-0 z-[100] bg-zinc-950/98 overflow-y-auto hidden flex-col items-center justify-start p-4 md:p-8 font-sans transition-all duration-300">
+      
+      <!-- Sticky Dynamic Utility Reader Toolbar -->
+      <div class="sticky top-4 z-[110] w-full max-w-4xl bg-zinc-900/90 backdrop-blur-md border border-zinc-800 rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-4 mb-6 shadow-2xl">
+        <!-- PDF Document Metadata -->
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded bg-red-500/10 flex items-center justify-center text-red-500 font-bold text-xs border border-red-500/20">
+            PDF
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-white tracking-tight">Aishwarya_S_Resume.pdf</h4>
+            <p class="text-[9px] font-mono text-zinc-500">Google Chrome Embedded Document • 1 Page</p>
+          </div>
+        </div>
+
+        <!-- Zoom and Page Counters -->
+        <div class="flex items-center gap-4 text-xs font-mono">
+          <div class="flex items-center gap-2 bg-black/40 border border-zinc-800 rounded-lg px-2 py-1">
+            <button id="pdf-btn-zoom-out" class="w-5 h-5 rounded hover:bg-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#00f2fe]" title="Zoom Out">-</button>
+            <span id="pdf-zoom-val" class="text-[10px] text-zinc-300 min-w-[35px] text-center">100%</span>
+            <button id="pdf-btn-zoom-in" class="w-5 h-5 rounded hover:bg-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#00f2fe]" title="Zoom In">+</button>
+          </div>
+          <span class="text-zinc-550 text-[10px]">Page 1 / 1</span>
+        </div>
+
+        <!-- Action Panel -->
+        <div class="flex items-center gap-2.5">
+          <!-- Print Button -->
+          <button id="pdf-btn-print" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500 hover:text-black text-xs font-mono font-medium transition-all cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-3a2 2 0 00-2-2H9a2 2 0 00-2 2v3a2 2 0 002 2zm5-17h2a2 2 0 012 2v3a2 2 0 01-2 2h-2v-7z"></path>
+            </svg>
+            <span>Print / Save</span>
+          </button>
+
+          <!-- Close Overlay -->
+          <button id="pdf-btn-close" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#00f2fe]/10 border border-[#00f2fe]/30 text-[#00f2fe] hover:bg-[#00f2fe] hover:text-black text-xs font-mono font-medium transition-all cursor-pointer">
+            <span>Close View</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Centered Interactive Document Sheet -->
+      <div class="w-full flex justify-center items-start pb-12 transition-all duration-300">
+        <div id="pdf-document-paper" class="w-full max-w-2xl bg-white text-black p-10 md:p-14 shadow-2xl rounded border border-zinc-150 relative origin-top transition-transform duration-200" style="font-family: Arial, sans-serif;">
+          
+          <!-- Header (Prone to exact PDF scanned structure) -->
+          <div class="border-b-2 border-black pb-4 text-center">
+            <h1 class="text-3xl font-bold uppercase tracking-tight text-black">Aishwarya S</h1>
+            <div class="text-xs text-zinc-700 mt-1.5 flex flex-wrap justify-center items-center gap-x-2 gap-y-1">
+              <span>aishuuu0408@gmail.com</span>
+              <span class="text-zinc-400">|</span>
+              <span>9791193452</span>
+              <span class="text-zinc-400">|</span>
+              <span>Chennai</span>
+            </div>
+            <p class="text-xs text-zinc-850 font-semibold mt-1">
+              LinkedIn: <a href="https://www.linkedin.com/in/aishwarya-s-503927277" target="_blank" class="text-blue-600 hover:underline">www.linkedin.com/in/aishwarya-s-503927277</a>
+            </p>
+          </div>
+
+          <!-- Summary -->
+          <div class="mt-5 space-y-2">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Summary</h2>
+            <p class="text-xs text-zinc-900 leading-relaxed">
+              Final year Computer Science Engineering student with interest in Artificial Intelligence and Machine Learning, with hands-on experience in NLP and Large Language Models. Experience in building AI-based applications and working with data-driven models for real-world problems.
+            </p>
+          </div>
+
+          <!-- Experience -->
+          <div class="mt-5 space-y-3">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Experience</h2>
+            <div class="space-y-1">
+              <div class="flex justify-between items-baseline text-xs font-bold text-black">
+                <span>TECHSTAR CHENNAI</span>
+                <span class="font-normal text-zinc-600 font-mono">NOVEMBER-DECEMBER 2025</span>
+              </div>
+              <ul class="list-disc list-outside text-xs text-zinc-800 leading-relaxed space-y-1 pl-4 mt-1">
+                <li>Worked extensively with SQL Server Management Studio (SSMS) for database operations.</li>
+                <li>Performed CRUD operations, complex JOIN queries, views, and stored procedures on employee datasets.</li>
+                <li>Designed and modified database schemas and tables to improve data organization and retrieval efficiency.</li>
+                <li>Collaborated with team members to achieve target results.</li>
+                <li>Identified issues, analysed information and provided solutions to problems.</li>
+                <li>Enhanced working relationships by participating in team-building activities.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="mt-5 space-y-3">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Education</h2>
+            <div class="space-y-2.5 text-xs text-zinc-900 font-sans">
+              <div>
+                <div class="flex justify-between font-bold text-black">
+                  <span>B.E., Computer Science and Engineering</span>
+                  <span class="font-normal font-mono text-zinc-650">2023 — 2027</span>
+                </div>
+                <p class="text-zinc-600 font-semibold">Velammal Engineering College, Chennai</p>
+                <p class="text-zinc-650 text-[11px] font-semibold">GPA: 8</p>
+              </div>
+              
+              <div>
+                <div class="flex justify-between font-bold text-black">
+                  <span>HSC Matriculation</span>
+                  <span class="font-normal font-mono text-zinc-650">2019 — 2023</span>
+                </div>
+                <p class="text-zinc-600 font-semibold">Everwin Matriculation Higher Secondary School, Chennai</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="mt-5 space-y-2">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs text-zinc-900 font-sans">
+              <ul class="list-disc list-outside space-y-1.5 pl-4">
+                <li><strong class="text-black">Programming:</strong> Python, SQL</li>
+                <li><strong class="text-black">Backend / Frameworks:</strong> Flask, Django (Basics)</li>
+                <li><strong class="text-black">AI / Machine Learning:</strong> Machine Learning, NLP, LLMs, RAG, Prompt Engineering</li>
+              </ul>
+              <ul class="list-disc list-outside space-y-1.5 pl-4">
+                <li><strong class="text-black">Libraries:</strong> Pandas, NumPy, Scikit-learn, Hugging Face</li>
+                <li><strong class="text-black">Database:</strong> SQL Server Management Studio (SSMS)</li>
+                <li><strong class="text-black">Tools:</strong> Git, Docker, Jupyter Notebook, FAISS</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="mt-5 space-y-2">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Certifications</h2>
+            <ul class="list-disc list-outside text-xs text-zinc-850 leading-relaxed space-y-1.5 pl-4">
+              <li>Natural Language Processing — NPTEL — Apr 2026</li>
+              <li>Deep Learning — NPTEL — Apr 2026</li>
+              <li>Artificial Intelligence & Machine Learning (AI & ML) — ICTRD — Jan 2025</li>
+              <li>Python Programming — ICTRD — Jan 2024</li>
+              <li>Artificial Intelligence & Machine Learning (AIML) — EduTech — Jan 2024</li>
+            </ul>
+          </div>
+
+          <!-- Projects -->
+          <div class="mt-5 space-y-2">
+            <h2 class="text-sm font-bold uppercase border-b border-zinc-800 tracking-wider text-black pb-0.5">Projects</h2>
+            <div class="font-sans">
+              <p class="text-xs font-bold text-black">DocuMind AI – Intelligent Document Chatbot using RAG</p>
+              <ul class="list-disc list-outside text-xs text-zinc-800 leading-relaxed space-y-1.5 pl-4 mt-1">
+                <li>Built an AI chatbot using LangChain and Hugging Face to answer queries from custom documents.</li>
+                <li>Implemented document retrieval using embeddings and FAISS vector database.</li>
+                <li>Designed an end-to-end pipeline including text chunking, embedding generation, and response synthesis using LLMs.</li>
+                <li>Integrated transformer-based models to generate context-aware responses.</li>
+                <li>Evaluated response quality and improved retrieval accuracy.</li>
+              </ul>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Printable Monochromatic Executive Resume Layout -->
+    <div id="print-resume-layout" class="print-resume-only p-8 space-y-6">
+      <div class="border-b-4 border-black pb-4 flex justify-between items-end">
+        <div>
+          <h1 class="text-3xl font-bold uppercase tracking-tight text-black">Aishwarya S</h1>
+          <p class="text-sm font-semibold tracking-wide text-zinc-800">Final Year B.E. Computer Science and Engineering</p>
+          <p class="text-xs text-zinc-650 mt-1">aishuuu0408@gmail.com | +91 9791193452 | Chennai, Tamil Nadu</p>
+        </div>
+        <p class="text-xs text-zinc-500 font-mono">linkedin.com/in/aishwarya-s-503927277</p>
+      </div>
+
+      <!-- Resume Summary -->
+      <div class="space-y-1.5">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Summary</h2>
+        <p class="text-xs text-zinc-805 leading-relaxed">
+          Final year Computer Science Engineering student with interest in Artificial Intelligence and Machine Learning, with hands-on experience in NLP and Large Language Models. Experience in building AI-based applications and working with data-driven models for real-world problems.
+        </p>
+      </div>
+
+      <!-- Experience -->
+      <div class="space-y-2">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Experience</h2>
+        <div class="space-y-2">
+          <div class="flex justify-between items-baseline text-xs font-bold text-black">
+            <span>TECHSTAR CHENNAI</span>
+            <span class="font-normal font-mono text-zinc-600">Nov 2025 — Dec 2025</span>
+          </div>
+          <p class="text-xs font-semibold text-zinc-700 italic">Database Operations Intern</p>
+          <ul class="list-disc list-inside text-xs text-zinc-800 leading-relaxed space-y-1 pl-2">
+            <li>Worked extensively with SQL Server Management Studio (SSMS) for database operations.</li>
+            <li>Performed CRUD operations, complex JOIN queries, views, and stored procedures on employee datasets.</li>
+            <li>Designed and modified database schemas and tables to improve data organization and retrieval efficiency.</li>
+            <li>Collaborated with team members to achieve target results.</li>
+            <li>Identified issues, analysed information and provided solutions to problems.</li>
+            <li>Enhanced working relationships by participating in team-building activities.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="space-y-2">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Education</h2>
+        <div class="space-y-2 text-xs text-zinc-805">
+          <div class="flex justify-between font-bold text-black">
+            <span>B.E., Computer Science and Engineering</span>
+            <span class="font-normal font-mono">2023 — 2027</span>
+          </div>
+          <p class="text-zinc-600">Velammal Engineering College, Chennai // Cumulative GPA: 8 / 10</p>
+          
+          <div class="flex justify-between font-bold text-black mt-2">
+            <span>HSC Secondary Education</span>
+            <span class="font-normal font-mono">2019 — 2023</span>
+          </div>
+          <p class="text-zinc-600">Everwin Matriculation Higher Secondary School, Chennai</p>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="space-y-2">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Skills</h2>
+        <div class="grid grid-cols-2 gap-4 text-xs">
+          <div>
+            <p class="font-bold text-black">Programming & Databases:</p>
+            <p class="text-zinc-750">Python, SQL, SSMS SQL Server</p>
+            <p class="font-bold text-black mt-1.5">Frameworks & Libraries:</p>
+            <p class="text-zinc-750">Flask, Django (Basics), NumPy, Pandas, Scikit-learn</p>
+          </div>
+          <div>
+            <p class="font-bold text-black">AI & Machine Learning:</p>
+            <p class="text-zinc-755">NLP, Large Language Models, RAG Search Pipelines, FAISS Vector Indexing</p>
+            <p class="font-bold text-black mt-1.5">Tools:</p>
+            <p class="text-zinc-755">Git, Docker, Jupyter Notebook, FAISS</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="space-y-2">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Certifications</h2>
+        <ul class="list-disc list-inside text-xs text-zinc-800 leading-relaxed pl-2">
+          <li>Natural Language Processing — NPTEL — Apr 2026</li>
+          <li>Deep Learning — NPTEL — Apr 2026</li>
+          <li>Artificial Intelligence & Machine Learning (AI & ML) — ICTRD — Jan 2025</li>
+          <li>Python Programming — ICTRD — Jan 2024</li>
+          <li>Artificial Intelligence & Machine Learning (AIML) — EduTech — Jan 2024</li>
+        </ul>
+      </div>
+
+      <!-- Projects -->
+      <div class="space-y-2">
+        <h2 class="text-sm font-bold uppercase border-b border-black tracking-wider text-black pb-0.5">Projects</h2>
+        <div>
+          <p class="text-xs font-bold text-black">DocuMind AI – Intelligent Document Chatbot using RAG</p>
+          <ul class="list-disc list-inside text-xs text-zinc-800 leading-relaxed pl-2 space-y-0.5 mt-0.5">
+            <li>Built an AI chatbot using LangChain and Hugging Face to answer queries from custom documents.</li>
+            <li>Implemented document retrieval using embeddings and FAISS vector database.</li>
+            <li>Designed an end-to-end pipeline including text chunking, embedding generation, and response synthesis using LLMs.</li>
+            <li>Integrated transformer-based models to generate context-aware responses.</li>
+            <li>Evaluated response quality and improved retrieval accuracy.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
